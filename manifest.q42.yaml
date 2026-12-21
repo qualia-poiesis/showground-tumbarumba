@@ -26,3 +26,13 @@ artifacts:
   primary_10d: "dist/showground-tumbarumba-pbr.10d"
   gtop_q42: "dist/showground-tumbarumba-gtop.q42"
   lore_q42: "dist/artefact.q42"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:41a460bcab003e2dfd8694c0f87e93f35b4e5d4e29df310e44c01011740dd3d3"
+  pre_upgrade_sha256: "41a460bcab003e2dfd8694c0f87e93f35b4e5d4e29df310e44c01011740dd3d3"
