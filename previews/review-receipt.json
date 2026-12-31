@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 91264,
-    "path": "\\\\?\\C:\\github\\poiesis\\showground-tumbarumba\\dist\\showground-tumbarumba.10d",
+    "path": "\\/?/<workspace>/poiesis/showground-tumbarumba/dist/showground-tumbarumba.10d",
     "sha256": "fb3dda38808cb7501e63c25037cf085f5b0d2232409989a9faf4b3b35d12afdd"
   },
   "textures": {
