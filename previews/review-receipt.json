@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 93952,
-    "path": "\\\\?\\C:\\github\\poiesis\\showground-tumbarumba\\dist\\showground-tumbarumba.10d",
+    "path": "showground-tumbarumba/dist/showground-tumbarumba.10d",
     "sha256": "c1f963fe16dcb44bab052739101cf496cc01f1a967315c5b28926947cdab587a"
   },
   "textures": {
     "asset_key": "outputs/showground-tumbarumba.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\showground-tumbarumba\\dist\\showground-tumbarumba.hmc",
+    "hmc_path": "showground-tumbarumba/dist/showground-tumbarumba.hmc",
     "hmc_sha256": "b90067bff5da80dcf0295b3b14a0474e697c62df7e3c6f7e49be47edf09c8d0f",
     "requested": 0,
     "resident": 0
